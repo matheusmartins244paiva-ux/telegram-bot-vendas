@@ -1,0 +1,14 @@
+{
+  "name": "telegram-bot-vendas",
+  "version": "1.0.0",
+  "description": "Bot de vendas para Telegram",
+  "main": "index.js",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0",
+    "mercadopago": "^1.5.17",
+    "dotenv": "^16.0.3"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
